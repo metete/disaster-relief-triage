@@ -1,0 +1,9 @@
+# Python
+venv/
+__pycache__/
+.env
+
+# Mac / iOS
+.DS_Store
+xcuserdata/
+DerivedData/
